@@ -1,6 +1,18 @@
 <h1>Hello, I'm Francisco!
 
-<a href="https://www.linkedin.com/in/francisco-josé-l-451621256/">Cybersecurity Student | Penetration Testing | Network Security</a>
+<h3>Cybersecurity Student | Penetration Testing | Network Security</h3>
+
+## About Me
+
+I'm a Cybersecurity student with a background in Web Application Development (DAW) and a strong interest in offensive security, penetration testing and network security.
+
+My technical background includes web development, programming fundamentals and cybersecurity training. I'm currently strengthening my knowledge of networking, Linux systems and security tools through hands-on practice and personal projects.
+
+I'm particularly interested in understanding how networks and systems operate, identifying vulnerabilities, analysing potential attack vectors and learning how to secure infrastructures.
+
+I believe in continuous learning, technical rigor and taking responsibility for the quality of my work. My goal is to develop into a skilled cybersecurity professional through practical experience, research and continuous improvement.
+
+## 👨‍💻 Projects 👨‍💻
 
 <h2>👨‍💻Projects👨‍💻</h2>
 
