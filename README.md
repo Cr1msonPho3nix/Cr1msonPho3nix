@@ -1,6 +1,6 @@
 <h1>Hello, I'm Francisco!
 
-<a href="https://www.linkedin.com/in/francisco-josé-l-451621256/">Cybersecurity Professional</a>
+<a href="https://www.linkedin.com/in/francisco-josé-l-451621256/">Cybersecurity Student | Penetration Testing | Network Security</a>
 
 <h2>👨‍💻Projects👨‍💻</h2>
 
